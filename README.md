@@ -1,5 +1,5 @@
 
-<!-- ===================== HERO SECTION ===================== -->
+<!-- ================= HERO ================= -->
 
 <div align="center">
 
@@ -9,11 +9,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Applications;Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+GenAI;Code.+Create.+Experiment.+Repeat." />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/sachinparmar80409-art">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-312E81?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Status-Always%20Learning-0E7490?style=for-the-badge"/>
 
@@ -21,13 +18,13 @@
 
 <br/>
 
-<!-- ===================== ABOUT ===================== -->
+---
 
 ## ◈ ABOUT ME
 
-<img align="right" width="155" src="https://skillicons.dev/icons?i=python&theme=dark" />
+<img align="right" width="140" src="https://skillicons.dev/icons?i=python&theme=dark" />
 
-I'm **Sachin Parmar**, a second-year B.Tech student specializing in Artificial Intelligence and Machine Learning.
+I'm **Sachin Parmar**, a second-year B.Tech student specializing in **Artificial Intelligence and Machine Learning**.
 
 I enjoy exploring how technology works, understanding intelligent systems, and transforming ideas into practical software applications.
 
@@ -35,15 +32,13 @@ I enjoy exploring how technology works, understanding intelligent systems, and t
 - 💻 Strengthening programming and problem-solving fundamentals.
 - 📊 Exploring Data Analytics and Machine Learning.
 - 🤖 Learning Generative AI, LLMs and RAG.
-- 🚀 Building projects to gain real-world engineering experience.
+- 🚀 Building projects to gain practical engineering experience.
 
 <br clear="right"/>
 
-> "Don't just learn technology. Understand it, experiment with it, and build something meaningful."
+> Learn the fundamentals. Build meaningful projects. Understand what you create.
 
 ---
-
-<!-- ===================== TECH STACK ===================== -->
 
 ## ◈ TECHNOLOGIES & TOOLS
 
@@ -72,8 +67,6 @@ I enjoy exploring how technology works, understanding intelligent systems, and t
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-
 ## ◈ FEATURED PROJECTS
 
 <div align="center">
@@ -86,27 +79,25 @@ I enjoy exploring how technology works, understanding intelligent systems, and t
 
 ### 🔍 DataLens — Smart Data Analysis Tool
 
-A data analysis application designed to make dataset exploration and visualization easier.
+A data analysis application designed to simplify dataset exploration and visualization.
 
 - Dataset exploration and analysis.
-- Data visualization and insights.
-- Interactive Streamlit interface.
+- Interactive data visualization.
+- Insights through an easy-to-use interface.
 
-**Technologies:** Python · Pandas · Streamlit · Data Visualization
+**Tech:** Python · Pandas · Streamlit
 
 ### 🤖 S.AI — AI Chatbot
 
-An AI-powered chatbot project built while exploring LangChain and Generative AI.
+An AI-powered chatbot application built while exploring LangChain and Generative AI.
 
 - Exploring LLM-powered conversations.
 - Understanding LangChain workflows.
 - Learning application deployment.
 
-**Technologies:** Python · LangChain · LLMs
+**Tech:** Python · LangChain · LLMs · Streamlit
 
 ---
-
-<!-- ===================== GITHUB ANALYTICS ===================== -->
 
 ## ◈ GITHUB ANALYTICS
 
@@ -124,7 +115,21 @@ An AI-powered chatbot project built while exploring LangChain and Generative AI.
 
 ---
 
-<!-- ===================== CURRENT FOCUS ===================== -->
+## ◈ CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinparmar80409-art&bg_color=0D1117&color=67E8F9&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="GitHub Contribution Activity Graph"/>
+
+<br/><br/>
+
+<a href="https://github.com/sachinparmar80409-art">
+<img width="100%" src="https://ghchart.rshah.org/6366f1/sachinparmar80409-art" alt="GitHub Contributions Calendar"/>
+</a>
+
+</div>
+
+---
 
 ## ◈ CURRENTLY EXPLORING
 
@@ -143,20 +148,6 @@ An AI-powered chatbot project built while exploring LangChain and Generative AI.
 
 ---
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-
-## ◈ CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinparmar80409-art&bg_color=0d1117&color=67e8f9&line=6366f1&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" />
-
-</div>
-
----
-
-<!-- ===================== CONNECT ===================== -->
-
 ## ◈ LET'S CONNECT
 
 <div align="center">
@@ -168,6 +159,8 @@ An AI-powered chatbot project built while exploring LangChain and Generative AI.
 <br/><br/>
 
 **Always curious. Always building. Always learning.**
+
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:101D38,100:312E81&height=110&section=footer" />
 
