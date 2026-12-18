@@ -42,10 +42,13 @@ I enjoy exploring how technology works, understanding intelligent systems, and t
 
 ## ◈ TECHNOLOGIES & TOOLS
 
+
+<!-- Programming & Development -->
+
 ### Programming & Development
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=python,flask,git,github,vscode,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" />
 </div>
 
 ### Data & Visualization
